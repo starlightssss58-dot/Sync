@@ -1,0 +1,9 @@
+{
+  "projectId": "YOUR_PROJECT_ID",
+  "apiKey": "YOUR_WEB_API_KEY",
+  "email": "you@example.com",
+  "password": "YOUR_PASSWORD",
+  "folder": "C:\\PhoneSync",
+  "maxFileMB": 20,
+  "intervalSeconds": 10
+}
